@@ -1,6 +1,0 @@
-id=meu_bootanimation_som
-name=Bootanimation com Som
-version=v1.0
-versionCode=1
-author=Voce
-description=Substitui o bootanimation.zip e toca audio.wav apos o boot
