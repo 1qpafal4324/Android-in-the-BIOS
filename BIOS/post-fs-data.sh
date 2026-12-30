@@ -1,13 +1,9 @@
 #!/system/bin/sh
+MODDIR=${0%/*}
 (
-while [ "$(getprop init.svc.bootanim)" != "running" ]; do
-sleep 0.2
-done
-
-for i in $(seq 1 90); do
-resetprop service.bootanim.exit 0
-sleep 0.2
-done
-
-resetprop service.bootanim.exit 1
+  while [ "$(getprop init.svc.bootanim)" != "running" ]; do
+    sleep 0.2
+  done
+  sleep 1.5
+  "$MODDIR/tinyplay" "$MODDIR/audio.wav" -D 0 -d 3
 ) &
