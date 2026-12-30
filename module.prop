@@ -1,0 +1,6 @@
+id=android-in-the-bios
+name=Android in the BIOS
+version=v1.0
+versionCode=1
+author=1qpafal4324
+description=An implementation of Android within the BIOS, providing an intuitive experience inside the BIOS, similar to UEFI.
