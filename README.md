@@ -2,7 +2,7 @@
 
 Android implementation in the BIOS for the Realme Note 50.
 
-![](assets/image1.jpg)
+![](assets/Image1.jpg)
 
 # Compatibility
 - **Android:** 13.
